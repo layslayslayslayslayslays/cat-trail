@@ -1,0 +1,13 @@
+:root { --ink: #2f2b36; --soft: #8a8592; --paper: #fffdf9; --mist: #eef3f5; --accent: #f07f6e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(180deg, #ffffff 0%, var(--mist) 100%); color: var(--ink);
+  font: 300 18px/1.6 "Outfit", -apple-system, "Segoe UI", Roboto, sans-serif; min-height: 100vh; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 20px 80px; }
+h1 { font-weight: 300; font-size: 56px; letter-spacing: 1px; margin: 16px 0 4px; text-transform: lowercase; }
+h2 { font-weight: 400; font-size: 22px; margin: 36px 0 6px; text-transform: lowercase; }
+p, li { color: var(--ink); }
+.soft { color: var(--soft); }
+a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 4px; }
+img.icon { width: 96px; height: 96px; border-radius: 22px; display: block; }
+ul { padding-left: 20px; }
+footer { margin-top: 56px; font-size: 15px; color: var(--soft); }
